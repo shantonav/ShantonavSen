@@ -34,7 +34,7 @@ Partner with business stakeholders on technology strategy, delivery, risk and co
 - Own technology and design choices for client solutions; lead discovery workshops and align technical roadmaps with business priorities and engineering delivery.
 - Serve as principal for nine direct reports, conducting performance reviews and mentoring architects and engineers.
 - Worked with **Fiserv (2021–2022)** on a merchant self-onboarding solution, applying workflow automation and reusable services to simplify onboarding.
-- Working with **ING Lease (from 2022)** on its next-generation leasing platform within their transformation roadmap within retail banking, designing cloud-native architecture to support digital customer journeys.
+- Working with **ING Lease (from 2022)** on its next-generation leasing platform within their transformation roadmap within retail banking, designing cloud-native target architecture to support digital customer journeys.
 - Work with autonomous engineering teams accountable for operating and maintaining resilient production platforms; contribute to improvements in release speed, delivery consistency, quality control and incident reduction.
 - Contribute to business continuity, disaster recovery, GDPR and risk/compliance assessments, including network and firewall controls and penetration-testing activities.
 
